@@ -7,6 +7,7 @@ We're just getting started. So stay tuned for more updates soon!
 ## Features
 
 [[Tab Triggers]]
+
 [[Documentation Lookup]]
 
 ## Ninja Tricks
