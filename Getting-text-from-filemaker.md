@@ -1,8 +1,8 @@
 ... because copy and paste just isn't cool enough.
 
-## Method A: Service
+### Method A: Service
 
-Did you know that you can make a workflow in Automator and turn it into a service that you can call from your contextual menu? With this method, all you have to do is highlight your text, right-click, then select "TextMate: Open in File". Then your text will be copied into TextMate into a temporary file.
+With this method, all you have to do is highlight your text, right-click, then select "TextMate: Open in File". Then your text will be copied into TextMate into a temporary file. The temporary file is nice because saving it prompts TextMate to set the language, and you can easily close the file without bothering with the "Don't you want to save?" prompt.
 
 Just download the attached package and follow the instructions in the READ_ME file.
 
