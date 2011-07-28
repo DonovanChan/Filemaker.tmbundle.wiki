@@ -10,5 +10,7 @@ We're just getting started. So stay tuned for more updates soon!
 
 [[Documentation Lookup]]
 
+[[Clipboard Manipulation]]
+
 ## Ninja Tricks
 [[Getting Text From FileMaker]]
