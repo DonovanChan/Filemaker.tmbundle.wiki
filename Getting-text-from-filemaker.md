@@ -7,3 +7,7 @@ With this method, all you have to do is highlight your text, right-click, then s
 Just download the attached package and follow the instructions in the READ_ME file.
 
 [Open In TextMate.zip](http://dl.dropbox.com/u/27269482/Open%20In%20TextMate.zip)
+
+### Method B: Copy and Paste
+
+C'mon, it isn't _that_ difficult is it?
