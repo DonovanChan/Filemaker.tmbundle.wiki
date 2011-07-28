@@ -4,4 +4,10 @@ We're just getting started. So stay tuned for more updates soon!
 
 # Contents
 
+## Features
+
+[[Tab Triggers]]
+[[Documentation Lookup]]
+
+## Ninja Tricks
 [[Getting Text From FileMaker]]
