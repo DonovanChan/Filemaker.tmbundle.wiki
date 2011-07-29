@@ -16,3 +16,7 @@ Keyword shorthand versions of words:
 For example, typing "leftval" will expand to "LeftValues ( template1 ; template2 )"
 
 Previous incarnations of the bundle included snippets for things like the PHP API, SmartPill PHP and zippScript. If you would like any of those added. Let us know via email or, preferably, by submitting an issue on the github page.
+
+### Alternatives
+
+Some people prefer to have their code snippets available to them system-wide. You can do this using utilities like [TextExpander](http://smilesoftware.com/TextExpander/index.html) and [QuickKeys](http://startly.com/products/quickeys/mac/4/). Hal Gumbert even put together a pack of snippets, called [FMSnippets](http://campsoftware.com/products/fmsnippets/), for you to use with TextExpander. Those utilities also empower you to do more advanced things like trigger AppleScripts.
