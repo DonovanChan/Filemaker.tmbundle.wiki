@@ -16,3 +16,7 @@ We're just getting started. So stay tuned for more updates soon!
 
 ## Ninja Tricks
 [[Getting Text From FileMaker]]
+
+## Support
+
+[[FAQ]]
