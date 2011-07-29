@@ -1,3 +1,7 @@
+### Why use TextMate when you can insert code snippets using TextExpander?
+
+Actually, I don't even use snippets for my functions. I prefer to memorize and type them. TextMate offers other powers like documentation lookup, easy code formatting, find and replace, etc. I also like to version my custom functions in git and sync them to [github](https://github.com/DonovanChan/fmfunctions), which TextMate makes really easy. For the really power hungry, you can even generate tables and scripts using this bundle.
+
 ### Why don't the snippets expand for me?
 
 Many of the bundle snippets are bound to a certain language. Check that the language for your current document is set to "FileMaker". Do this by selecting from the languages available in the left-hand side of the footer bar.
