@@ -1,5 +1,7 @@
 ... because copy and paste just isn't cool enough.
 
+TextMate actually provides a command for pulling text in from Cocoa text fields (see the [TextMate Manual](http://manual.macromates.com/en/using_textmate_from_terminal#cocoa_text_fields)). However, I have been unable to get that to work.
+
 ### Method A: Service
 
 With this method, all you have to do is highlight your text, right-click, then select "TextMate: Open in File". Then your text will be copied into TextMate into a temporary file. The temporary file is nice because saving it prompts TextMate to set the language, and you can easily close the file without bothering with the "Don't you want to save?" prompt.
