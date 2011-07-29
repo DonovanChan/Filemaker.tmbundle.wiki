@@ -10,6 +10,8 @@ We're just getting started. So stay tuned for more updates soon!
 
 [[Documentation Lookup]]
 
+[[Syntax Highlighting]]
+
 [[Clipboard Manipulation]]
 
 ## Ninja Tricks
