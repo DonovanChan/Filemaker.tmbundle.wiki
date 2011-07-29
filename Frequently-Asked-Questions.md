@@ -12,7 +12,7 @@ Open the Bundle Editor and edit the snippets from there. Please see "To create y
 
 ### How do I change or add new commands?
 
-You can always request features here on [github](https://github.com/DonovanChan/filemaker.tmbundle/issues "github issues page"), but it's much more empowering to learn it yourself! Open the Bundle Editor and edit the commands from there. Please see [[How To Create Your Own Commands]].
+You can always request features here on github in the [issues section](https://github.com/DonovanChan/filemaker.tmbundle/issues "github issues page"), but it's much more empowering to learn it yourself! Open the Bundle Editor and edit the commands from there. Please see [[How To Create Your Own Commands]].
 
 ### How do I get involved in improving this bundle?
 
