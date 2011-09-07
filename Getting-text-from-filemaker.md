@@ -8,7 +8,9 @@ With this method, all you have to do is highlight your text, right-click, then s
 
 Just download the attached package and follow the instructions in the READ_ME file.
 
-[Open In TextMate.zip](http://dl.dropbox.com/u/27269482/Open%20In%20TextMate.zip)
+[Open In TextMate.zip](http://dl.dropbox.com/u/27269482/Open_In_TextMate.zip)
+
+(Note 9/7/11: The service available for download above no longer depends on the mate command. The mate command is not installed by default, so the service wasn't working for some people. With this new version, you can even customize the file name and behaviors if you know a little shell scripting.)
 
 ### Method B: Copy and Paste
 
