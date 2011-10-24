@@ -10,7 +10,8 @@ Just download the attached package and follow the instructions in the READ_ME fi
 
 [Open_In_TextMate.zip](http://dl.dropbox.com/u/27269482/Open_In_TextMate.zip)
 
-(Note 9/7/11: The service available for download above no longer depends on the mate command. The mate command is not installed by default, so the service wasn't working for some people. With this new version, you can even customize the file name and behaviors if you know a little shell scripting.)
+(Note 9/7/11: The service available for download above no longer depends on the mate command. The mate command is not installed by default, so the service wasn't working for some people. With this new version, you can even customize the file name and behaviors if you know a little shell scripting.
+Note 10/24/11: The path and name of files created by this service are not easier to customize.)
 
 ### Method B: Copy and Paste
 
