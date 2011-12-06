@@ -17,6 +17,8 @@ We're just getting started. So stay tuned for more updates soon!
 ## Ninja Tricks
 [[Getting Text From FileMaker]]
 
+[[Formatting Calculations In Place]]
+
 ## Support
 
 [[Frequently Asked Questions]]
