@@ -12,6 +12,12 @@ There are two central commands for getting data from the clipboard and loading i
 
 Note, you must have the current XML document assigned to the FileMaker Clipboard language in order to use these shortcuts.
 
+#### Alternative Methods
+
+To get the clipboard contents, you can also run the application below. This is a very fast and convenient method. Store it in your dock, in your scripts menu... anywhere. I like to call it using Quicksilver.
+
+[Get_Clipboard.zip](http://dl.dropbox.com/u/27269482/Get_Clipboard.zip)
+
 ### Example Workflow
 
 Here's a very simple example of how a workflow might look:
