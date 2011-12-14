@@ -1,4 +1,6 @@
-Tab triggers exist for every native FileMaker function. Templates are included for function parameters to allow you to tab through them. To discover or modify the abbreviated tab triggers, find the function in the FileMaker bundle menu (Bundles>FileMaker>[Function Category]>[Function Name]). You can also search for them by pressing ⌘^T.
+Tab triggers exist for every native FileMaker function. Templates are included for function parameters to allow you to tab through them. To discover or modify the abbreviated tab triggers, find the function in the FileMaker bundle menu (Bundles > FileMaker > [Function Category] > [Function Name]). You can also search for them by pressing ^-⌘-T.
+
+Note, the triggers are case-sensitive and must be typed in lower case.
 
 Keyword shorthand versions of words:
 
