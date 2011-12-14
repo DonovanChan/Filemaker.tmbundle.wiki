@@ -17,6 +17,8 @@ We're just getting started. So stay tuned for more updates soon!
 ## Ninja Tricks
 [[Getting Text From FileMaker]]
 
+[[Getting Clipboard Into TextMate]]
+
 [[Formatting Calculations In Place]]
 
 ## Support
