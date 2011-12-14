@@ -6,4 +6,4 @@ This AppleScript is basically the same as the bundle command, except that you ca
 [Get_Clipboard.zip](http://dl.dropbox.com/u/27269482/Get_Clipboard.zip)
 
 ### TextMate Command
-This is the default way of pulling clipboard contents into TextMate. The command is called _Get Snippet from Clipboard_. You can also use the keyboard shortcut ⌥⌘B.
+This is the default way of pulling clipboard contents into TextMate. The command is called _Get Snippet from Clipboard_. You can also use the keyboard shortcut ⌥-⌘-B.
