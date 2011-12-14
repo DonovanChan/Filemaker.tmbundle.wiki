@@ -14,9 +14,7 @@ Note, you must have the current XML document assigned to the FileMaker Clipboard
 
 #### Alternative Methods
 
-To get the clipboard contents, you can also run the application below. This is a very fast and convenient method. Store it in your dock, in your scripts menu... anywhere. I like to call it using Quicksilver.
-
-[Get_Clipboard.zip](http://dl.dropbox.com/u/27269482/Get_Clipboard.zip)
+See [[Getting Clipboard Contents Into TextMate]]
 
 ### Example Workflow
 
@@ -24,12 +22,12 @@ Here's a very simple example of how a workflow might look:
 
 1. Copy script steps in FileMaker
 1. Switch to TextMate
-1. Get snippet from clipboard using ⌘+Opt+B
+1. Get snippet from clipboard using ⌘-⌥-B
 1. Manipulate text
 	* Change variable names
 	* Change table occurrence names
 	* Change function name
 	* Add function parameter
-1. Load the snippet to FileMaker's clipboard using ⌘+B
+1. Load the snippet to FileMaker's clipboard using ⌘-B
 1. Switch to FileMaker
 1. Paste in your new script steps
