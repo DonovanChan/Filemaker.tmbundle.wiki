@@ -24,3 +24,5 @@ We're just getting started. So stay tuned for more updates soon!
 ## Support
 
 [[Frequently Asked Questions]]
+
+[[Tips for Windows Users]]
