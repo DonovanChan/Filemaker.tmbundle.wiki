@@ -2,5 +2,5 @@ TextMate is available on Mac OS X only. Fortunately, there are Windows applicati
 
 ## Windows-Based Applications
 
-## E-TtextEditor
+## E-TextEditor
 [Official Website](http://www.e-texteditor.com/)
