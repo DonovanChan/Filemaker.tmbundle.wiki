@@ -1,5 +1,7 @@
 The TextMate bundle for FileMaker provides a _Tidy_ command. But sometimes it's not worth the round trip to TextMate if your interaction with the calculation is minimal. That's what the _FileMaker: Format Calc_ service is for. Just select your text, run the service from your contextual menu, and there you go – your calculation is formatted!
 
+The download also contains a plain script that you can run any way of your choosing (scripts menu, Quicksilver, dock, etc). Just copy your text, run the script and paste.
+
 [Format_Calc.zip](http://dl.dropbox.com/u/27269482/Format_Calc.zip)
 
 ### Installation Instructions
