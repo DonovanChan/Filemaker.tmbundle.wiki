@@ -18,4 +18,4 @@ Yes, but only if you hack the file. (Hint: Open the package contents of the serv
 
 **Why isn't the service enabled when I'm in FileMaker's calculation dialog?**
 
-I'm not sure why, but the only way I've found to call services while in the calculation dialog is from the contextual menu (i.e., right-clicking).
+In other words, the services are grayed out under your Apple () menu. I don't know why. But you can call your service via the contextual menu (i.e., right-clicking)
