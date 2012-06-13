@@ -7,7 +7,7 @@ TextMate actually provides a command for pulling text in from Cocoa text fields 
 Couldn't be easier:
 
 * Press keyboard shortcut while in FileMaker calculation dialog
-* Temp file opens in TextMate with syntax highlighting ready to go. Make your changes.
+* Temp file opens in TextMate with language pre-selected. Make your changes.
 * Save and close the file. QuickCursor will copy the text back into your FileMaker dialog!
 
 Download [QuickCursor](http://www.hogbaysoftware.com/products/quickcursor) ($5 in the Mac App Store).
