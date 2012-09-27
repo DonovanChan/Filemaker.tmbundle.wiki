@@ -15,7 +15,9 @@ Welcome to the filemaker.tmbundle wiki!
 ## Ninja Tricks
 [[Getting Text From FileMaker]]
 
-[[Getting Clipboard Contents Into TextMate]]
+[[Getting the Clipboard (Into TextMate)]]
+
+[[Loading the Clipboard (Into FileMaker)]]
 
 [[Formatting Calculations In Place]]
 
