@@ -7,3 +7,6 @@ This AppleScript is basically the same as the bundle command, except that you ca
 
 ### TextMate Command
 This is the default way of pulling clipboard contents into TextMate. The command is called _Load Snippet to Clipboard_. You can also use the keyboard shortcut ⌘-B.
+
+## Related Articles
+* [[Getting the Clipboard (Into TextMate)]]
