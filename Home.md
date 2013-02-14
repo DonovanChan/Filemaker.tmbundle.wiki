@@ -17,7 +17,7 @@ Welcome to the filemaker.tmbundle wiki!
 
 [[Getting the Clipboard (Into TextMate)]]
 
-[[Loading the Clipboard (Into FileMaker)]]
+[[Setting the Clipboard (Into FileMaker)]]
 
 [[Formatting Calculations In Place]]
 
