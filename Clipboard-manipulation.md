@@ -14,7 +14,7 @@ Note, you must have the current XML document assigned to the FileMaker Clipboard
 
 #### Alternative Methods
 
-See [[Getting Clipboard Contents Into TextMate]]
+See [[Getting the Clipboard (Into TextMate)]]
 
 ### Example Workflow
 
