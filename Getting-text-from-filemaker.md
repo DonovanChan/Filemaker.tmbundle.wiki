@@ -18,7 +18,7 @@ With this method, all you have to do is highlight your text, right-click, then s
 
 Just download the attached package and follow the instructions in the READ_ME file.
 
-[Send_To_TextMate.zip](http://dl.dropbox.com/u/27269482/Send_To_TextMate.zip)
+[Send_To_TextMate.zip](https://www.dropbox.com/s/rf22gc3fnb0uqpg/Send_To_TextMate.zip?dl=1)
 
 Update 9/7/11: The service available for download above no longer depends on the mate command. The mate command is not installed by default, so the service wasn't working for some people. With this new version, you can even customize the file name and behaviors if you know a little shell scripting.  
 Update 10/24/11: The path and name of files created by this service are now easier to customize.  
