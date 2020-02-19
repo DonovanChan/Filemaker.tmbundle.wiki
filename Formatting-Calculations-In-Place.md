@@ -2,7 +2,7 @@ The TextMate bundle for FileMaker provides a _Tidy_ command. But sometimes it's 
 
 The download also contains a plain script that you can run any way of your choosing (scripts menu, Quicksilver, dock, etc). Just copy your text, run the script and paste.
 
-[Format_Calc.zip](http://dl.dropbox.com/u/27269482/Format_Calc.zip)
+[Format_Calc.zip](https://www.dropbox.com/s/q55jv4vwopgroed/Format_Calc.zip?dl=1)
 
 ### Installation Instructions
 
